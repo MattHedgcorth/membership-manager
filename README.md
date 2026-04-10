@@ -24,6 +24,32 @@ A modern, full-stack administrative tool for managing legacy ASP.NET Membership 
 - **Responsive Layout**: Optimized for various screen sizes
 - **Interactive Tooltips**: Hover over usernames and applications to view GUIDs
 
+## 📸 Screenshots
+
+### Database Connection
+![Database Connection](screenshots/connect.png)
+*Connect to SQL Server instances and select databases with ASP.NET Membership schema*
+
+### Find Users
+![Find Users](screenshots/find-user.png)
+*Search and browse users across databases with advanced filtering*
+
+### Create New User
+![Create New User](screenshots/new-user.png)
+*Add new users with customizable profile properties*
+
+### Edit User Details
+![Edit User](screenshots/edit-user.png)
+*Manage user information, passwords, roles, and profile data*
+
+### Role Management
+![Role Management](screenshots/roles.png)
+*Create and manage roles with cascade delete support*
+
+### Application Management
+![Application Management](screenshots/applications.png)
+*View and create ASP.NET applications*
+
 ## 📋 Prerequisites
 
 Before you begin, ensure you have the following installed:
